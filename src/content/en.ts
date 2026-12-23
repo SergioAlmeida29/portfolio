@@ -3,9 +3,9 @@ import type { SiteContent } from './types'
 export const en: SiteContent = {
   meta: {
     description:
-      'Sérgio Almeida — software engineer focused on backend and AI. Informatics and Computing Engineering student at FEUP, Porto. Open to new challenges.',
+      'Sérgio Almeida, software engineer in Porto. Backend and AI. Informatics and Computing Engineering student at FEUP.',
     ogDescription:
-      'Software engineer focused on backend and AI. FEUP student, Porto.',
+      'Software engineer in Porto. Backend and AI. FEUP student.',
   },
 
   ui: {
@@ -13,9 +13,6 @@ export const en: SiteContent = {
     open: 'Open',
     close: 'Close',
     backToTop: 'Back to top',
-    detail: 'Detail',
-    whatIDid: 'What I did',
-    result: 'Result',
     menu: 'Menu',
     language: 'Language',
   },
@@ -35,7 +32,7 @@ export const en: SiteContent = {
 
   hero: {
     eyebrow: 'Software engineer · Porto',
-    lede: 'I build backend systems and AI products, from the first prototype to deployment.',
+    lede: 'I study Informatics Engineering at FEUP and work mostly on backend and AI.',
     primaryCta: 'See my work',
     cvCta: 'Download CV',
     contactCta: 'Contact',
@@ -53,36 +50,21 @@ export const en: SiteContent = {
     unavailable: 'Activity not available at build time.',
   },
 
-
   internships: {
     title: 'Work experience',
-    product: 'The product',
     roles: [
       {
         org: 'WEBA',
         role: 'Software Engineer, summer internship',
         when: 'Jul 2026 – Sep 2026',
         summary:
-          'Full-stack app that reads invoice data automatically, combining QR codes with OCR across mixed layouts and file formats.',
-        mine: 'Sole developer, from the first commit to the production deployment.',
+          'App that reads invoices through QR codes and OCR, replacing manual data entry. I was the only developer, through to production.',
         stack: ['Angular', '.NET', 'C#', 'Docker', 'CI/CD', 'OCR'],
-        challenge:
-          'Accept several file types, extract information from documents with different structures, and expose that data reliably to real clients.',
-        did: [
-          'Angular frontend and .NET backend, both written by me',
-          'QR code reading and the OCR extraction pipeline across multiple document layouts',
-          'Docker containerisation and the full CI/CD pipeline',
-          'Production deployment and release',
-        ],
-        impact: [
-          'Handles a flow of more than 10,000 invoices a year',
-          'Left production-ready at the end of the internship',
-          'Removes manual data entry for invoices arriving in mixed formats',
-        ],
-        metrics: [
-          { value: '10k+', label: 'invoices / year' },
-          { value: '1', label: 'developer' },
-          { value: 'Sep 2026', label: 'in production' },
+        detail: [
+          'Angular frontend and .NET backend',
+          'Data extraction from documents with different formats and layouts',
+          'Docker, CI/CD and deployment',
+          'Handles more than 10,000 invoices a year',
         ],
       },
       {
@@ -90,26 +72,11 @@ export const en: SiteContent = {
         role: 'AI Engineer, curricular internship',
         when: 'Feb 2026 – Jul 2026',
         summary:
-          'Ticketing sales intelligence for the Portuguese Football Federation: predictive models behind an API.',
-        mine: 'One of a team of ten. The API and the models were mine.',
+          'Ticketing analysis and stadium occupancy forecasts for the Portuguese Football Federation and Liga Portugal. In a team of ten, I owned the API and the models.',
         stack: ['Python', 'C#', 'ASP.NET Core', 'Azure SQL', 'ML'],
-        challenge:
-          'Turn analytical results into something a business team can use, on an architecture that survives the jump from proof of concept to product.',
-        did: [
-          'RESTful API in ASP.NET Core, exposing the analysis to the product',
-          'Data analysis in Python over historical ticketing data',
-          'Predictive models forecasting stadium occupancy',
-          'Azure SQL integration',
-        ],
-        impact: [
-          'Occupancy forecasts above 95% accuracy',
-          'Gives the sales side a data-backed read on each fixture',
-          'Delivered for the Portuguese Football Federation',
-        ],
-        metrics: [
-          { value: '95%+', label: 'forecast accuracy' },
-          { value: '10+', label: 'people on the team' },
-          { value: 'FPF', label: 'the client' },
+        detail: [
+          'Predictive models in Python, built on past ticket sales',
+          'REST API in ASP.NET Core, backed by Azure SQL, that exposes the analysis to the product',
         ],
       },
     ],
@@ -131,14 +98,13 @@ export const en: SiteContent = {
         kind: 'AI Critical Challenge, 2nd place',
         when: '2025',
         summary:
-          'Real-time voice assistant built at the AI Critical Challenge, run by Critical Software and AEFEUP. Speech in, an LLM and retrieval in the middle, speech out — built in under a week.',
+          'Assistant that listens, interprets the request and answers out loud, in real time. Built in under a week.',
         stack: ['Speech-to-text', 'LLMs', 'RAG', 'text-to-speech', 'Web Audio API'],
         detail: [
-          'Second place with a team of two, against teams of five. I built the whole system; my teammate handled the documentation',
-          'Speech to text, interpretation by an LLM, retrieval through RAG, and the answer converted back to speech',
-          'Several APIs integrated into one system, fast enough to hold a natural conversation',
-          'Real-time audio visualiser with no libraries: AudioContext and AnalyserNode with a 256-point FFT driving a Canvas animation, plus echo cancellation, noise suppression and automatic gain control',
-          '€500 prize. The challenge application is private; the public repository is the frontend extracted from it',
+          'Team of two, against teams of five: I built the system, my teammate wrote the documentation',
+          'Audio visualiser in Canvas, with no libraries',
+          '€500 prize, in a challenge run by Critical Software and AEFEUP',
+          'The challenge code is private; the frontend is public',
         ],
         links: [
           { label: 'Frontend demo', href: 'https://sergioalmeida29.github.io/Critical-FrontEnd/' },
@@ -150,13 +116,12 @@ export const en: SiteContent = {
         kind: 'Personal project, this site',
         when: '2026',
         summary:
-          'This site, self-hosted end to end. It runs on a repurposed laptop at home, reachable from the internet through a Cloudflare Tunnel, with separate staging and production environments — for €0 a month.',
+          'This site runs on an old laptop at my house, with no cloud costs.',
         stack: ['React', 'TypeScript', 'Tailwind', 'Nginx', 'Cloudflare Tunnel', 'GitHub Actions'],
         detail: [
-          'Self-hosted on a repurposed Acer laptop: no cloud bill, full control of the stack',
-          'Cloudflare Tunnel in front of Nginx, with no ports exposed to the internet',
-          'main to production and dev to staging behind Cloudflare Access, with atomic deploys from GitHub Actions',
-          'Accessibility as a requirement: keyboard navigation, visible focus, reduced-motion support',
+          'Cloudflare Tunnel in front of Nginx, with no exposed ports',
+          'Separate staging and production, with atomic deploys from GitHub Actions',
+          'Keyboard navigation and reduced motion support',
         ],
         links: [
           { label: 'Code', href: 'https://github.com/SergioAlmeida29/portfolio' },
@@ -167,13 +132,12 @@ export const en: SiteContent = {
         kind: 'Co-founder and developer',
         when: '2019 – 2023',
         summary:
-          'Online community with custom backend systems, a database behind hundreds of player accounts, and more than 100 concurrent players.',
+          'Game server with custom systems, hundreds of accounts and more than 100 concurrent players.',
         stack: ['Lua', 'PHP', 'MySQL', 'Blender'],
         detail: [
-          'Designed the backend systems and the database holding hundreds of accounts and their persistent state',
-          'Caching to keep queries fast with a hundred-plus players writing at once',
-          'Wrote and integrated the server-side scripts, and managed the asset pipeline',
-          'Ran the community side too: moderation, support and the team around it',
+          'Database and server scripts, with caching to cope with simultaneous writes',
+          'Adapted and optimised 3D assets',
+          'Managed the team, moderation and player support',
         ],
       },
       {
@@ -181,16 +145,14 @@ export const en: SiteContent = {
         kind: 'Personal project',
         when: '2026',
         summary:
-          'My faculty gives students an AI endpoint that only takes text in and gives text out. I built a router in front of it that turns it into a general-purpose one — tools, images, context and reasoning effort included.',
+          'My faculty gives students an AI endpoint that only takes and returns text. This router adds tools, files and context management.',
         stack: ['Next.js', 'TypeScript', 'Prisma', 'Supabase', 'Vercel'],
         detail: [
-          'A frontier model API does a lot more than answer: tool calling, context management, token budgets, model selection, reasoning effort. The faculty endpoint does none of it. The router adds all of it on top of plain text in, plain text out',
-          'Tool calling on an endpoint that has no notion of tools — enough that a coding agent can be pointed at it',
-          'Images and PDFs are extracted to text, audio is transcribed through an external API, so the model handles input it was never exposed to',
-          'Effort levels that turn one question into several passes, instead of making the user pick a model',
-          'Streaming chat over Server-Sent Events, with RAG over uploaded documents and web pages',
-          'SSRF protection on URL ingestion: localhost, private networks and 169.254.x.x all blocked',
-          'Used daily through exam season, by me and by a handful of friends',
+          'Tool calling good enough to plug in a coding agent',
+          'Images, PDFs and audio converted to text',
+          'RAG over documents and web pages, with SSRF protection',
+          'Effort levels that split a question into several passes',
+          'Used daily during exam season, by me and a few friends',
         ],
         links: [
           { label: 'Demo', href: 'https://iafeup.vercel.app' },
@@ -202,13 +164,11 @@ export const en: SiteContent = {
         kind: 'Competition, 1st place',
         when: '2026',
         summary:
-          'First place overall among more than 200 participants, competing individually across a series of engineering challenges.',
-        stack: ['Analysis', 'hands-on problem solving', 'working under time pressure'],
+          'First place among more than 200 participants, in a series of engineering challenges.',
+        stack: [],
         detail: [
-          'More than 200 participants, competing individually rather than in teams',
-          'Successive challenges of different kinds, from hands-on field problems to engineering and problem solving',
-          'Judged by panels from several industry companies',
-          'First place in the overall standings',
+          'Individual competition, with hands-on and problem-solving challenges',
+          'Judged by panels from several companies',
         ],
       },
       {
@@ -216,13 +176,12 @@ export const en: SiteContent = {
         kind: 'European competition',
         when: '2026',
         summary:
-          'A robot that picks objects off a track and clears them, designed, built and programmed from scratch in 24 hours.',
+          'Robot that picks objects off a track, built by a team in 24 hours.',
         stack: ['Arduino', 'ultrasonic sensors', 'electronics', 'woodwork'],
         detail: [
-          'Team competition: 24 hours from reading the problem to a robot that ran',
-          'Everything by hand, from cutting the wood to assembling the circuit and writing the Arduino firmware',
-          'Parts and sensors had to be bought with a fixed budget of points, so every sensor was a trade-off rather than a free choice',
-          'Ultrasonic sensors for distance, driving the pick-up logic',
+          'Wooden frame, circuit and firmware made from scratch',
+          'Parts bought with a fixed budget of points',
+          'Pick-up driven by distance sensors',
         ],
       },
     ],
@@ -233,11 +192,11 @@ export const en: SiteContent = {
     groups: [
       {
         label: 'Backend',
-        items: ['Python', 'C#', 'ASP.NET Core', 'FastAPI', 'SQL', 'REST APIs', 'microservices'],
+        items: ['Python', 'C#', 'ASP.NET Core', 'FastAPI', 'REST APIs', 'microservices', 'SQL', 'PostgreSQL', 'Azure SQL', 'Prisma'],
       },
       {
         label: 'Frontend',
-        items: ['TypeScript', 'Angular', 'React', 'Next.js', 'Tailwind', 'Prisma'],
+        items: ['TypeScript', 'Angular', 'React', 'Next.js', 'Tailwind'],
       },
       {
         label: 'AI and data',
@@ -245,8 +204,7 @@ export const en: SiteContent = {
       },
       {
         label: 'Infrastructure',
-        items:
-          ['Docker', 'CI/CD', 'GitHub Actions', 'Nginx', 'Cloudflare', 'PostgreSQL', 'Azure SQL', 'testing', 'sanitizers'],
+        items: ['Docker', 'CI/CD', 'GitHub Actions', 'Nginx', 'Cloudflare'],
       },
     ],
   },
@@ -264,23 +222,13 @@ export const en: SiteContent = {
         when: '2023 – Present',
         role: 'Member',
         org: 'Tuna de Engenharia da U.Porto',
-        note: 'Lead organiser of the XI Encontro Solidário de Tunas.',
-        detail: [
-          'Lead organiser of the XI Encontro Solidário de Tunas, with over a thousand people involved',
-          'Budget, logistics and sponsors, coordinated with the groups taking part',
-          'Years of performing live, which is where I learned to hold a room',
-        ],
+        note: 'Lead organiser of the XI Encontro Solidário de Tunas, with over a thousand people involved: budget, logistics and sponsors.',
       },
       {
         when: '2024 – Present',
         role: 'Technical support for events',
         org: 'FEUP',
-        note: 'Sound, video and lighting at faculty events.',
-        detail: [
-          'Setting up and operating sound, video and lighting at faculty events',
-          'Live operation, where a problem has to be solved while the room is watching',
-          'From small talks to full auditoriums',
-        ],
+        note: 'Setting up and running sound, video and lighting at live events.',
       },
     ],
     languagesLabel: 'Languages',
@@ -300,6 +248,6 @@ export const en: SiteContent = {
     heading: "Let's talk.",
     email: 'sergioalmeida29.05@gmail.com',
     cv: 'Download CV',
-    location: 'Porto, Portugal. Open to new challenges.',
+    location: 'Porto, Portugal',
   },
 }

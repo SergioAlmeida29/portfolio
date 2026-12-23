@@ -86,22 +86,17 @@ function ExpandableContent({
   )
 }
 
-export function DetailList({ title, items }: { title: string; items: string[] }) {
+export function DetailList({ items }: { items: string[] }) {
   return (
-    <div>
-      <p className="font-mono text-[11px] text-muted/70">
-        {title}
-      </p>
-      <ul className="mt-3 space-y-2">
-        {items.map((item) => (
-          <li
-            key={item}
-            className="border-l border-line pl-4 text-sm leading-relaxed text-muted"
-          >
-            {item}
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className="max-w-2xl space-y-2">
+      {items.map((item) => (
+        <li
+          key={item}
+          className="border-l border-line pl-4 text-sm leading-relaxed text-muted"
+        >
+          {item}
+        </li>
+      ))}
+    </ul>
   )
 }

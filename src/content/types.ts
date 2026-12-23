@@ -1,17 +1,12 @@
 export type Link = { label: string; href: string }
-export type Metric = { value: string; label: string }
 
 export type Role = {
   org: string
   role: string
   when: string
   summary: string
-  mine: string
   stack: string[]
-  challenge: string
-  did: string[]
-  impact: string[]
-  metrics: Metric[]
+  detail: string[]
 }
 
 export type Project = {
@@ -29,7 +24,6 @@ export type EducationRow = {
   role: string
   org: string
   note: string
-  detail?: string[]
 }
 
 export type SkillGroup = {
@@ -44,9 +38,6 @@ export type SiteContent = {
     open: string
     close: string
     backToTop: string
-    detail: string
-    whatIDid: string
-    result: string
     menu: string
     language: string
   }
@@ -69,7 +60,7 @@ export type SiteContent = {
     updated: string
     unavailable: string
   }
-  internships: { title: string; product: string; roles: Role[] }
+  internships: { title: string; roles: Role[] }
   contributions: {
     title: string
     listLabel: string
