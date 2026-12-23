@@ -3,9 +3,9 @@ import type { SiteContent } from './types'
 export const pt: SiteContent = {
   meta: {
     description:
-      'Sérgio Almeida — software engineer focado em backend e inteligência artificial. Estudante de Engenharia Informática e Computação na FEUP, Porto. Aberto a novos desafios.',
+      'Sérgio Almeida, software engineer no Porto. Backend e inteligência artificial. Estudante de Engenharia Informática e Computação na FEUP.',
     ogDescription:
-      'Software engineer focado em backend e inteligência artificial. Estudante na FEUP, Porto.',
+      'Software engineer no Porto. Backend e inteligência artificial. Estudante na FEUP.',
   },
 
   ui: {
@@ -13,9 +13,6 @@ export const pt: SiteContent = {
     open: 'Abrir',
     close: 'Fechar',
     backToTop: 'Voltar ao topo',
-    detail: 'Detalhe',
-    whatIDid: 'O que fiz',
-    result: 'Resultado',
     menu: 'Menu',
     language: 'Idioma',
   },
@@ -35,7 +32,7 @@ export const pt: SiteContent = {
 
   hero: {
     eyebrow: 'Software engineer · Porto',
-    lede: 'Construo sistemas backend e produtos com inteligência artificial, do primeiro protótipo ao deployment.',
+    lede: 'Estudo Engenharia Informática na FEUP e trabalho sobretudo em backend e inteligência artificial.',
     primaryCta: 'Ver trabalho',
     cvCta: 'Descarregar CV',
     contactCta: 'Contacto',
@@ -53,36 +50,21 @@ export const pt: SiteContent = {
     unavailable: 'Atividade indisponível no momento do build.',
   },
 
-
   internships: {
     title: 'Experiência profissional',
-    product: 'O produto',
     roles: [
       {
         org: 'WEBA',
         role: 'Software Engineer, estágio de verão',
         when: 'Jul 2026 – Set 2026',
         summary:
-          'Aplicação full-stack que lê dados de faturas automaticamente, combinando QR codes e OCR em estruturas e formatos diferentes.',
-        mine: 'Único developer, do primeiro commit ao deployment em produção.',
+          'Aplicação que lê faturas por QR code e OCR e dispensa a introdução manual dos dados. Fui o único developer, até à produção.',
         stack: ['Angular', '.NET', 'C#', 'Docker', 'CI/CD', 'OCR'],
-        challenge:
-          'Aceitar vários tipos de ficheiro, extrair informação de documentos com estruturas diferentes e disponibilizá-la de forma fiável a clientes reais.',
-        did: [
-          'Frontend em Angular e backend em .NET, ambos escritos por mim',
-          'Leitura de QR codes e pipeline de extração por OCR sobre vários tipos de documento',
-          'Containerização com Docker e todo o pipeline de CI/CD',
-          'Deployment e colocação em produção',
-        ],
-        impact: [
-          'Suporta um fluxo de mais de 10 000 faturas por ano',
-          'Ficou pronto para produção no final do estágio',
-          'Elimina a introdução manual de dados de faturas em formatos mistos',
-        ],
-        metrics: [
-          { value: '10k+', label: 'faturas / ano' },
-          { value: '1', label: 'developer' },
-          { value: 'Set 2026', label: 'em produção' },
+        detail: [
+          'Frontend em Angular e backend em .NET',
+          'Extração de dados de documentos com formatos e estruturas diferentes',
+          'Docker, CI/CD e deployment',
+          'Suporta mais de 10 000 faturas por ano',
         ],
       },
       {
@@ -90,26 +72,11 @@ export const pt: SiteContent = {
         role: 'AI Engineer, estágio curricular',
         when: 'Fev 2026 – Jul 2026',
         summary:
-          'Ticketing sales intelligence para a Federação Portuguesa de Futebol: modelos preditivos por trás de uma API.',
-        mine: 'Um numa equipa de dez. A API e os modelos eram meus.',
+          'Análise de bilheteira e previsão da lotação do estádio para a Federação Portuguesa de Futebol e a Liga Portugal. Numa equipa de dez, fiquei com a API e os modelos.',
         stack: ['Python', 'C#', 'ASP.NET Core', 'Azure SQL', 'ML'],
-        challenge:
-          'Transformar resultados analíticos em algo que uma equipa de negócio usa, com uma arquitetura que aguenta a passagem de prova de conceito a produto.',
-        did: [
-          'API RESTful em ASP.NET Core, a expor a análise ao produto',
-          'Análise de dados em Python sobre o histórico de vendas de bilhetes',
-          'Modelos preditivos para a lotação do estádio',
-          'Integração com Azure SQL',
-        ],
-        impact: [
-          'Previsões de lotação com mais de 95% de precisão',
-          'Dá a quem vende uma leitura de cada jogo apoiada em dados',
-          'Entregue para a Federação Portuguesa de Futebol',
-        ],
-        metrics: [
-          { value: '95%+', label: 'de precisão' },
-          { value: '10+', label: 'pessoas na equipa' },
-          { value: 'FPF', label: 'o cliente' },
+        detail: [
+          'Modelos preditivos em Python, a partir do histórico de vendas de bilhetes',
+          'API REST em ASP.NET Core, ligada a Azure SQL, que expõe a análise ao produto',
         ],
       },
     ],
@@ -131,14 +98,13 @@ export const pt: SiteContent = {
         kind: 'AI Critical Challenge, 2.º lugar',
         when: '2025',
         summary:
-          'Assistente por voz em tempo real, construído no AI Critical Challenge, organizado pela Critical Software e pela AEFEUP. Voz à entrada, um LLM e recuperação pelo meio, voz à saída — feito em menos de uma semana.',
+          'Assistente que ouve, interpreta o pedido e responde por voz, em tempo real. Construído em menos de uma semana.',
         stack: ['Speech-to-text', 'LLMs', 'RAG', 'text-to-speech', 'Web Audio API'],
         detail: [
-          'Segundo lugar com uma equipa de dois, contra equipas de cinco. Construí o sistema inteiro; o meu colega tratou da documentação',
-          'Voz para texto, interpretação por LLM, recuperação por RAG, e a resposta convertida de volta para voz',
-          'Várias APIs integradas num sistema coerente e rápido o suficiente para conversa natural',
-          'Visualizador de áudio em tempo real sem bibliotecas: AudioContext e AnalyserNode com FFT de 256 a alimentar uma animação em Canvas, mais echo cancellation, noise suppression e automatic gain control',
-          'Prémio de 500 euros. A aplicação do desafio é privada; o repositório público é o frontend extraído dela',
+          'Equipa de dois, contra equipas de cinco: fiz o sistema, o meu colega a documentação',
+          'Visualizador de áudio em Canvas, sem bibliotecas',
+          'Prémio de 500 €, num desafio da Critical Software e da AEFEUP',
+          'O código do desafio é privado; o frontend é público',
         ],
         links: [
           { label: 'Demo do frontend', href: 'https://sergioalmeida29.github.io/Critical-FrontEnd/' },
@@ -150,13 +116,12 @@ export const pt: SiteContent = {
         kind: 'Projeto pessoal, este site',
         when: '2026',
         summary:
-          'Este site, self-hosted de ponta a ponta. Corre num portátil reaproveitado em casa, acessível a partir da internet por um Cloudflare Tunnel, com ambientes de staging e produção separados — a 0 € por mês.',
+          'Este site corre num portátil antigo, em minha casa, sem custos de cloud.',
         stack: ['React', 'TypeScript', 'Tailwind', 'Nginx', 'Cloudflare Tunnel', 'GitHub Actions'],
         detail: [
-          'Self-hosted num portátil Acer reaproveitado: sem fatura de cloud e com controlo total do stack',
-          'Cloudflare Tunnel à frente do Nginx, sem portas expostas à internet',
-          'main para produção e dev para staging atrás de Cloudflare Access, com deploys atómicos por GitHub Actions',
-          'Acessibilidade como requisito: navegação por teclado, foco visível, suporte a reduced-motion',
+          'Cloudflare Tunnel à frente do Nginx, sem portas expostas',
+          'Staging e produção separados, com deploys atómicos por GitHub Actions',
+          'Navegação por teclado e suporte a reduced motion',
         ],
         links: [
           { label: 'Código', href: 'https://github.com/SergioAlmeida29/portfolio' },
@@ -167,13 +132,12 @@ export const pt: SiteContent = {
         kind: 'Cofundador e developer',
         when: '2019 – 2023',
         summary:
-          'Comunidade online com sistemas backend próprios, uma base de dados por trás de centenas de contas de jogador, e mais de 100 jogadores em simultâneo.',
+          'Servidor de jogo com sistemas próprios, centenas de contas e mais de 100 jogadores em simultâneo.',
         stack: ['Lua', 'PHP', 'MySQL', 'Blender'],
         detail: [
-          'Desenho dos sistemas backend e da base de dados com centenas de contas e o respetivo estado persistente',
-          'Caching para manter as queries rápidas com mais de cem jogadores a escrever ao mesmo tempo',
-          'Desenvolvimento e integração dos scripts do servidor, e gestão do pipeline de assets',
-          'Gestão da comunidade também: moderação, apoio e a equipa à volta',
+          'Base de dados e scripts do servidor, com caching para aguentar as escritas em simultâneo',
+          'Adaptação e otimização de assets 3D',
+          'Gestão da equipa, da moderação e do apoio aos jogadores',
         ],
       },
       {
@@ -181,16 +145,14 @@ export const pt: SiteContent = {
         kind: 'Projeto pessoal',
         when: '2026',
         summary:
-          'A faculdade dá aos alunos um endpoint de IA que só aceita texto e só devolve texto. Construí um router à frente dele que o transforma num endpoint completo — com ferramentas, imagens, gestão de contexto e níveis de esforço.',
+          'A faculdade dá aos alunos um endpoint de IA que só aceita e devolve texto. Este router acrescenta-lhe ferramentas, ficheiros e gestão de contexto.',
         stack: ['Next.js', 'TypeScript', 'Prisma', 'Supabase', 'Vercel'],
         detail: [
-          'A API de um modelo de fronteira faz muito mais do que responder: chama ferramentas, gere contexto, gere orçamento de tokens, escolhe modelo, define esforço de raciocínio. O endpoint da faculdade não faz nada disso. O router acrescenta tudo isso por cima de texto a entrar e texto a sair',
-          'Chamada de ferramentas num endpoint que não tem noção do que é uma ferramenta — ao ponto de se lhe poder apontar um agente de código',
-          'Imagens e PDFs são extraídos para texto e o áudio é transcrito por uma API externa, para o modelo receber aquilo a que nunca foi exposto',
-          'Níveis de esforço que transformam uma pergunta em várias passagens, em vez de obrigar o utilizador a escolher modelo',
-          'Chat em streaming por Server-Sent Events, com RAG sobre documentos carregados e páginas web',
-          'Proteção contra SSRF na ingestão de URLs: localhost, redes privadas e 169.254.x.x bloqueados',
-          'Usado todos os dias na época de exames, por mim e por um punhado de amigos',
+          'Chamada de ferramentas suficiente para ligar um agente de código',
+          'Imagens, PDFs e áudio convertidos em texto',
+          'RAG sobre documentos e páginas web, com proteção contra SSRF',
+          'Níveis de esforço que dividem uma pergunta em várias passagens',
+          'Usado todos os dias na época de exames, por mim e por alguns amigos',
         ],
         links: [
           { label: 'Demo', href: 'https://iafeup.vercel.app' },
@@ -202,13 +164,11 @@ export const pt: SiteContent = {
         kind: 'Competição, 1.º lugar',
         when: '2026',
         summary:
-          'Primeiro lugar geral entre mais de 200 participantes, a competir individualmente numa série de desafios de engenharia.',
-        stack: ['Análise', 'resolução prática de problemas', 'trabalho sob pressão'],
+          'Primeiro lugar entre mais de 200 participantes, numa série de desafios de engenharia.',
+        stack: [],
         detail: [
-          'Mais de 200 participantes, a competir individualmente e não em equipa',
-          'Desafios sucessivos de naturezas diferentes, de problemas práticos de terreno a engenharia e resolução de problemas',
-          'Avaliação por júris de várias empresas da indústria',
-          'Primeiro lugar na classificação geral',
+          'Prova individual, com desafios práticos e de resolução de problemas',
+          'Avaliação por júris de várias empresas',
         ],
       },
       {
@@ -216,13 +176,12 @@ export const pt: SiteContent = {
         kind: 'Competição europeia',
         when: '2026',
         summary:
-          'Um robô que apanha objetos numa pista e retira-os, desenhado, construído e programado de raiz em 24 horas.',
+          'Robô que recolhe objetos de uma pista, construído em equipa em 24 horas.',
         stack: ['Arduino', 'sensores ultrassónicos', 'eletrónica', 'madeira'],
         detail: [
-          'Competição em equipa: 24 horas entre ler o problema e ter um robô a andar',
-          'Tudo feito à mão, do corte da madeira à montagem do circuito e ao firmware em Arduino',
-          'As peças e os sensores compravam-se com um orçamento fixo de pontos, por isso cada sensor era uma escolha com custo, e não uma opção livre',
-          'Sensores ultrassónicos para medir distância, a comandar a lógica de recolha',
+          'Estrutura em madeira, circuito e firmware feitos de raiz',
+          'Peças compradas com um orçamento fixo de pontos',
+          'Recolha comandada por sensores de distância',
         ],
       },
     ],
@@ -233,11 +192,11 @@ export const pt: SiteContent = {
     groups: [
       {
         label: 'Backend',
-        items: ['Python', 'C#', 'ASP.NET Core', 'FastAPI', 'SQL', 'APIs REST', 'microserviços'],
+        items: ['Python', 'C#', 'ASP.NET Core', 'FastAPI', 'APIs REST', 'microserviços', 'SQL', 'PostgreSQL', 'Azure SQL', 'Prisma'],
       },
       {
         label: 'Frontend',
-        items: ['TypeScript', 'Angular', 'React', 'Next.js', 'Tailwind', 'Prisma'],
+        items: ['TypeScript', 'Angular', 'React', 'Next.js', 'Tailwind'],
       },
       {
         label: 'IA e dados',
@@ -245,8 +204,7 @@ export const pt: SiteContent = {
       },
       {
         label: 'Infraestrutura',
-        items:
-          ['Docker', 'CI/CD', 'GitHub Actions', 'Nginx', 'Cloudflare', 'PostgreSQL', 'Azure SQL', 'testes', 'sanitizers'],
+        items: ['Docker', 'CI/CD', 'GitHub Actions', 'Nginx', 'Cloudflare'],
       },
     ],
   },
@@ -264,23 +222,13 @@ export const pt: SiteContent = {
         when: '2023 – Presente',
         role: 'Membro',
         org: 'Tuna de Engenharia da U.Porto',
-        note: 'Organizador principal do XI Encontro Solidário de Tunas.',
-        detail: [
-          'Organizador principal do XI Encontro Solidário de Tunas, com mais de mil pessoas envolvidas',
-          'Orçamento, logística e patrocínios, coordenados com os grupos participantes',
-          'Anos a atuar ao vivo, que é onde se aprende a segurar uma sala',
-        ],
+        note: 'Organizador principal do XI Encontro Solidário de Tunas, com mais de mil pessoas envolvidas: orçamento, logística e patrocínios.',
       },
       {
         when: '2024 – Presente',
         role: 'Apoio técnico a eventos',
         org: 'FEUP',
-        note: 'Som, imagem e iluminação em eventos da faculdade.',
-        detail: [
-          'Montagem e operação de som, imagem e iluminação em eventos da faculdade',
-          'Operação ao vivo, onde um problema tem de se resolver com a sala a assistir',
-          'De pequenas sessões a auditórios cheios',
-        ],
+        note: 'Montagem e operação de som, imagem e iluminação em eventos ao vivo.',
       },
     ],
     languagesLabel: 'Idiomas',
@@ -300,6 +248,6 @@ export const pt: SiteContent = {
     heading: 'Vamos falar.',
     email: 'sergioalmeida29.05@gmail.com',
     cv: 'Descarregar CV',
-    location: 'Porto, Portugal. Aberto a novos desafios.',
+    location: 'Porto, Portugal',
   },
 }

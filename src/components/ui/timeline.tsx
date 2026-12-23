@@ -1,5 +1,4 @@
 import {
-  AnimatePresence,
   motion,
   useInView,
   useReducedMotion,
@@ -7,8 +6,7 @@ import {
   useTransform,
 } from 'motion/react'
 import type { ReactNode } from 'react'
-import { useId, useRef, useState } from 'react'
-import { useContent } from '../../content'
+import { useRef } from 'react'
 
 const DOT_POS = 'absolute left-0 top-[2.2rem] md:left-[13.5rem]'
 const DOT_INNER = 'block h-2 w-2 -translate-x-[0.21875rem] rounded-full'
@@ -85,20 +83,15 @@ export function TimelineItem({
   role,
   org,
   note,
-  detail,
   index,
 }: {
   when: string
   role: string
   org: string
   note: string
-  detail?: readonly string[]
   index: number
 }) {
   const reduce = useReducedMotion()
-  const [open, setOpen] = useState(false)
-  const panelId = useId()
-  const { ui } = useContent()
 
   return (
     <motion.li
@@ -118,58 +111,6 @@ export function TimelineItem({
           <span className="text-muted">, {org}</span>
         </p>
         <p className="mt-1.5 max-w-prose text-sm leading-relaxed text-muted">{note}</p>
-
-        {detail && (
-          <>
-            <button
-              type="button"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              aria-controls={panelId}
-              aria-label={`${open ? ui.close : ui.open} ${role}`}
-              className="timeline-detail mt-1 inline-flex min-h-11 items-center gap-2 font-mono text-xs text-muted transition-colors hover:text-accent"
-            >
-              <motion.span
-                aria-hidden
-                animate={{ rotate: open ? 45 : 0 }}
-                transition={{ duration: reduce ? 0 : 0.35, ease: [0.16, 1, 0.3, 1] }}
-                className="text-[13px] leading-none"
-              >
-                +
-              </motion.span>
-              {ui.detail}
-            </button>
-
-            <AnimatePresence initial={false}>
-              {open && (
-                <motion.div
-                  id={panelId}
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: 'auto', opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{
-                    duration: reduce ? 0 : 0.42,
-                    ease: [0.16, 1, 0.3, 1],
-                    opacity: { duration: reduce ? 0 : 0.28 },
-                  }}
-                  className="overflow-hidden"
-                >
-                  <ul className="mt-4 space-y-2">
-                    {detail.map((d, i) => (
-                      <li
-                        key={i}
-                        className="flex max-w-prose gap-3 text-sm leading-relaxed text-muted"
-                      >
-                        <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-line-bright" />
-                        {d}
-                      </li>
-                    ))}
-                  </ul>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </>
-        )}
       </div>
     </motion.li>
   )

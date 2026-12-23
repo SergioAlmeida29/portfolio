@@ -6,7 +6,7 @@ import { DetailList, Expandable } from './ui/expandable'
 import { Tags } from './ui/tags'
 
 export function Projects() {
-  const { projects, ui } = useContent()
+  const { projects } = useContent()
 
   return (
     <Section id="projects" title={projects.title}>
@@ -32,9 +32,11 @@ export function Projects() {
                 }
               >
                 <div className="project-grid md:grid md:grid-cols-12 md:gap-8">
-                  <Tags items={p.stack} className="md:col-span-4" />
+                  <div className="md:col-span-4">
+                    {p.stack.length > 0 && <Tags items={p.stack} />}
+                  </div>
                   <div className="mt-6 md:col-span-8 md:mt-0">
-                    <DetailList title={ui.detail} items={p.detail} />
+                    <DetailList items={p.detail} />
                     {p.links && (
                       <div className="mt-5 flex flex-wrap gap-6">
                         {p.links.map((l) => (
